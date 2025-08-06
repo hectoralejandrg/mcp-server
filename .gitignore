@@ -61,3 +61,4 @@ Thumbs.db
 # Debug
 debug/
 .debug/ 
+app.yaml
